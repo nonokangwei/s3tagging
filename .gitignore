@@ -1,0 +1,15 @@
+# Env files with credentials
+env
+.env
+
+# Design/plan docs (internal only)
+DESIGN.md
+PLAN.md
+
+# Binary
+s3tagging
+
+# Go
+*.exe
+*.test
+*.out
